@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>박민후 수학연구소</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="박민후 수학연구소">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#ECEEF3">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+  html, body { margin: 0; height: 100%; background: #ECEEF3; font-family: system-ui, sans-serif; }
+  iframe { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; }
+  .msg { padding: 32px 24px; color: #16171B; line-height: 1.6; }
+</style>
+</head>
+<body>
+<script>
+  // ↓ 따옴표 안을 구글 앱스 스크립트 웹 앱 URL(…/exec 로 끝나는 주소)로 바꾸세요.
+  var APP_URL = "여기에_웹앱_URL";
+
+  if (APP_URL.indexOf("https://script.google.com/") === 0) {
+    var f = document.createElement("iframe");
+    f.src = APP_URL;
+    f.title = "조교 근무 기록";
+    f.setAttribute("allow", "clipboard-write");
+    document.body.appendChild(f);
+  } else {
+    document.body.innerHTML = '<p class="msg">아직 앱 주소가 연결되지 않았어요.<br>index.html의 APP_URL에 구글 앱스 스크립트 웹 앱 URL을 넣어 주세요.</p>';
+  }
+</script>
+</body>
+</html>
